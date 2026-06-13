@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rezervo Fushen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="small-title">Qendra Sportive</p>
+      <h1>Rezervo Fushen e Futbollit</h1>
+    </div>
+    <a class="call-button" href="#rezervo">Rezervo tani</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h2>Gjej orarin e lire dhe bej rezervimin per pak sekonda.</h2>
+        <p>Zgjedh qytetin, pastaj fushen, daten, oren dhe ruaje rezervimin.</p>
+        <div class="mini-field">
+          <span class="goal left-goal"></span>
+          <span class="center-line"></span>
+          <span class="center-circle"></span>
+          <span class="goal right-goal"></span>
+        </div>
+      </div>
+      <div class="score-box">
+        <span>Hapur sot</span>
+        <strong>09:00 - 23:00</strong>
+        <label for="citySearch">Qyteti</label>
+        <select id="citySearch" required>
+          <option value="Gjilan">Gjilan</option>
+          <option value="Ferizaj">Ferizaj</option>
+          <option value="Viti">Viti</option>
+          <option value="Prishtina">Prishtina</option>
+          <option value="Kamenice">Kamenice</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="fields-section">
+      <div class="section-heading">
+        <h2>Fushat ne <span id="cityTitle">Gjilan</span></h2>
+       
+      </div>
+
+      <div id="fieldsGrid" class="fields-grid">
+      </div>
+    </section>
+
+    <section id="rezervo" class="booking-area">
+      <form class="booking-form">
+        <h2>Forma e rezervimit</h2>
+
+        <label for="name">Emri</label>
+        <input id="name" type="text" placeholder="Shkruaj emrin" required>
+
+        <label for="phone">Telefoni</label>
+        <input id="phone" type="tel" placeholder="Shembull: 049 123 456" required>
+
+        <label for="date">Data</label>
+        <input id="date" type="date" required>
+
+        <label for="time">Ora</label>
+        <select id="time" required>
+          <option value="">Zgjedh oren</option>
+          <option>09:00</option>
+          <option>10:00</option>
+          <option>11:00</option>
+          <option>12:00</option>
+          <option>13:00</option>
+          <option>14:00</option>
+          <option>15:00</option>
+          <option>16:00</option>
+          <option>17:00</option>
+          <option>18:00</option>
+          <option>19:00</option>
+          <option>20:00</option>
+          <option>21:00</option>
+          <option>22:00</option>
+        </select>
+
+        <div class="chosen-box">
+          <span>Po rezervon:</span>
+          <strong id="chosenField">Gjilan - Fusha Genti</strong>
+        </div>
+
+        <button type="submit">Ruaj rezervimin</button>
+        <p id="message" class="message"></p>
+      </form>
+
+      <aside class="reservations-panel">
+        <div class="section-heading">
+          <h2>Rezervimet</h2>
+          <p>Rezervimet ruhen ne kete faqe derisa e rifreskon browser-in.</p>
+        </div>
+        <div id="reservationsList" class="reservations-list">
+          <p class="empty">Ende nuk ka rezervime.</p>
+        </div>
+        <div id="reservationControls" class="reservation-controls"></div>      </aside>
+    </section>
+  </main>
+
+  <footer>
+    <p>Projekti: Rezervimi i fushave te futbollit</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
